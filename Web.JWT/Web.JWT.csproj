@@ -1,14 +1,14 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <NoWarn>$(NoWarn);1591</NoWarn>
   </PropertyGroup>
   <PropertyGroup>
     <PackageId>Web.JWT</PackageId>
-    <VersionPrefix>1.0.3</VersionPrefix>
-    <VersionSuffix>dev-002</VersionSuffix>
+    <VersionPrefix>1.1.0</VersionPrefix>
+    <VersionSuffix>dev-001</VersionSuffix>
     <Authors>Dio Liew</Authors>
     <Description>A package to ease the configuration of JWT configuration.</Description>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>

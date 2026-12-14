@@ -1,13 +1,13 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
   </PropertyGroup>
   <PropertyGroup>
     <PackageId>Web.Configuration</PackageId>
     <!-- <Version>1.0.2</Version> -->
-    <VersionPrefix>1.0.3</VersionPrefix>
+    <VersionPrefix>1.1.0</VersionPrefix>
     <VersionSuffix>dev-001</VersionSuffix>
     <Authors>Dio Liew</Authors>
     <Description>A package to ease the configuration of Web.</Description>
@@ -20,8 +20,8 @@
       <None Include="README.md" Pack="true" PackagePath="\"/>
    </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="CSharpExt.Core" Version="1.1.1-dev-001" />
-    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.13" />
+    <PackageReference Include="CSharpExt.Core" Version="1.2.0-dev-001" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="11.0.1" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Settings\" />
